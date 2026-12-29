@@ -1,0 +1,1 @@
+const d=document.querySelector('#dialog');const m=document.querySelector('#message');document.querySelector('#login').onclick=()=>{m.textContent='Enter your details to enquire.';d.showModal()};document.querySelectorAll('.book').forEach(b=>b.onclick=()=>{m.textContent='Enquire about '+b.closest('article').querySelector('h3').textContent;d.showModal()});
